@@ -1,0 +1,17 @@
+{
+  "name": "성가대 음정 트레이너",
+  "short_name": "음정트레이너",
+  "description": "악보를 보며 노래하면 음정과 공명을 실시간으로 피드백해 주는 성가대 연습 앱",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1220",
+  "theme_color": "#0f1220",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
